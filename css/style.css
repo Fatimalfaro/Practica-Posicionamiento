@@ -1,0 +1,199 @@
+:root {
+  --bg: #111111;
+  --color-secundario: #222222;
+  --color-principal: #daff3e;
+  --blanco: #ffffff;
+  --color-texto: #aba7a7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: var(--bg);
+  color: var(--color-texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+article{
+  scroll-margin-top: 80px;
+}
+
+header{
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+}
+
+p{
+  margin-bottom: 10px;
+}
+
+h1, h2, h3{
+  margin: 15px 0px;
+}
+
+section ul, ol{
+  list-style-position: inside;
+}
+
+nav {
+  padding: 15px 0px;
+  background-color: var(--color-secundario);
+  /*position: fixed;
+  width: 100%;
+  z-index: 3;*/
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  text-align: center;
+}
+
+nav a {
+  color: var(--bg);
+  background-color: var(--color-principal);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 22px;
+  display: inline-block;
+  min-width: 130px;
+  transition: 30ms;
+}
+
+nav a:hover{
+  background-color: var(--blanco);
+  color: var(--bg);
+}
+
+main {
+  flex-grow: 1;
+  margin: 30px;
+  /*margin-top: 74px;*/
+}
+
+footer {
+  background-color: var(--color-secundario);
+  padding: 20px 0px;
+  text-align: center;
+}
+
+/*Ejemplo de posicionamiento relativo*/
+.cajaEjemplo{
+    background-color: var(--color-texto);
+    color: var(--color-secundario);
+    border: 2px solid var(--color-principal);
+    height: 250px;
+    position: relative;
+}
+
+.caja-parrafos{
+    width: 200px;
+    height: 50px;
+    padding: 10px;
+}
+
+.primer-parrafo{
+    background-color: lightblue;
+    position: relative;
+    top: 40px;
+    left: 50px;
+    z-index: 1; /*hace que el parrafo azul se vea primero que el rosa porque el otro z index del parrafo rosa es 0*/
+}
+
+.segundo-parrafo{
+    background-color: lightpink;
+    /*position: relative;*/
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+
+.img-baby-yoda{
+  height: 500px;
+  width: 500px;
+  object-fit: cover;
+
+}
+
+.datos-baby-yoda{
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: #111111;
+}
+
+.contenedor-baby-yoda{
+  position: relative;
+}
+
+.video-start-ward{
+  width: 100%;
+}
+
+.whatsapp{
+  background-color: var(--color-principal);
+  color: var(--bg);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 50px;
+  right: 30px;
+}
+
+/*ejemplo de sticky*/
+.contenedor-lego{
+  border: 2px dashed var(--color-principal);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.columna-sticky{
+  background-color: var(--color-principal);
+  color: var(--bg);
+  padding: 10px;
+  flex:1;
+  position: sticky;
+  top: 80px;
+}
+
+.columna-historia-lego{
+  flex:2;
+}
+
+.relleno{
+  height: 100vh;
+  border: 1px solid var(--color-texto);
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*dispositivos medianos*/
+@media(width>=768) {
+  
+}
+
+/*dispositivos grandes*/
+
+@media(width>=992px){
+  
+}
